@@ -1,0 +1,19 @@
+﻿Source document,Source location,Observation from source,Service situation identified,Scenario ID,Scenario description
+"Volkswagen Service Action 93P7, HV Battery Cell Module(s) (March 2024)",pp. 6 and 26,The inspection can find no affected modules when the manufacturer has identified none in advance.,Neither source identifies a module.,S01,No module requires replacement.
+,pp. 5 and 26,A dealer that identifies an affected module but cannot replace it records the finding and directs the customer to a battery repair dealer.,The first dealer records the finding at referral.,S02,A dealer refers the vehicle for repair.
+,"pp. 5, 26 and 29",The battery repair dealer repeats the inspection even if another dealer has already carried it out.,Two dealers inspect the same battery in succession.,S03,The next dealer repeats the inspection.
+,"pp. 1, 27, 28 and 29",The manufacturer can identify a module in advance. The dealer’s inspection may reveal no further modules.,Only the manufacturer identifies a module.,S04,The manufacturer flags a module.
+,pp. 28 and 30,A module identified in advance may also be identified by the dealer’s test.,Two findings concern one serial number.,S05,Both checks identify the same module.
+,pp. 9 and 29,The dealer’s inspection may identify affected modules in addition to those already listed.,The two sources identify different modules.,S06,Inspection reveals another module.
+,"pp. 8, 11 and 30",The bulletin accounts for modules that were replaced during an earlier service visit.,A previous repair explains why a listed module is absent.,S07,The listed module was replaced earlier.
+,p. 28,The position associated with a serial number may differ from the module’s position in the battery.,The same serial number appears in a different position.,S08,The listed position is inaccurate.
+,pp. 11 and 38,"When a listed serial number cannot be located, Volkswagen treats an earlier replacement as a possibility and calls for further investigation.",The available history leaves the absence unexplained.,S09,The listed module cannot be found.
+,p. 30,A test repeated after a repair may still identify a module that has already been replaced.,The test result still refers to the removed module.,S10,A repeat test flags a replaced module.
+,,,,,
+Column,What it contains,,,,
+Source document,The publication the observation comes from.,,,,
+Source location,The page or section containing the observation.,,,,
+Observation from source,A brief summary of the relevant passage.,,,,
+Service situation identified,The service situation drawn from the Volkswagen procedure.,,,,
+Scenario ID,"The case number, S01 to S10.",,,,
+Scenario description,What happens in the simulated service case.,,,,

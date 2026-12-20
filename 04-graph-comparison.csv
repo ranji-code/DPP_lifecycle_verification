@@ -1,0 +1,375 @@
+﻿Request ID,Competency question,What the service records show,Expected answer,Representation,Answer from graph,Direct result,Extra document reads,Triple patterns,Items represented,Correct items,Traceable items
+S01.Q1,Which dealer reported this inspection?,Dealer A signed the inspection record identified in the service report.,Dealer A,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer A,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer A,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer A,Correct,0,2,1,1,1
+,,,,UNTP,Dealer A,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer A,Correct,0,1,1,1,1
+S01.Q2,Which modules did the manufacturer or the inspecting dealer identify?,Neither the manufacturer’s notice nor the inspection lists an affected module.,No modules were identified.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No modules were identified.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,No modules were identified.,Correct,0,4,2,2,2
+,,,,OpenEPCIS,No modules were identified.,Correct,0,4,2,2,2
+,,,,UNTP,No modules were identified.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,No modules were identified.,Correct,0,2,2,2,2
+S01.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S01-r2.,Assessor X examined revision S01-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S01-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S01-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S01-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S01-r2.,Correct,0,3,2,2,2
+S01.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer A as the submitter. The operator recorded the update as accepted.,Dealer A could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer A could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S01.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “no findings”.,"The recycler could read the status field. The operator released the value ""no findings"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""no findings"".",Correct,0,2,2,2,2
+S01.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?",Neither the notice nor the inspection names a module to look up in the inventory.,No modules were identified for classification.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,No modules were identified for classification.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,No modules were identified for classification.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,No modules were identified for classification.,Correct,0,10,2,2,2
+,,,,UNTP,No modules were identified for classification.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,No modules were identified for classification.,Correct,0,4,2,2,2
+S02.Q1,Which dealer reported this inspection?,Dealer A signed the inspection record identified in the service report.,Dealer A,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer A,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer A,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer A,Correct,0,2,1,1,1
+,,,,UNTP,Dealer A,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer A,Correct,0,1,1,1,1
+S02.Q2,Which modules did the manufacturer or the inspecting dealer identify?,The notice lists no modules. Dealer A identified module A during the inspection.,Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S02.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S02-r2.,Assessor X examined revision S02-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S02-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S02-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S02-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S02-r2.,Correct,0,3,2,2,2
+S02.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer A as the submitter. The operator recorded the update as accepted.,Dealer A could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer A could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S02.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “referred”.,"The recycler could read the status field. The operator released the value ""referred"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""referred"".",Correct,0,2,2,2,2
+S02.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?","The inspection names A. The inventory includes A in position 1, and the repair history records no replacement of A.",Module A is present.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Module A is present.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Module A is present.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Module A is present.,Correct,0,10,2,2,2
+,,,,UNTP,Module A is present.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Module A is present.,Correct,0,4,2,2,2
+S03.Q1,Which dealer reported this inspection?,Dealer A made the referral. Dealer B signed the repeat inspection linked to this report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S03.Q2,Which modules did the manufacturer or the inspecting dealer identify?,The notice lists no modules. Dealer B identified module A again after the referral.,Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S03.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S03-r2.,Assessor X examined revision S03-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S03-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S03-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S03-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S03-r2.,Correct,0,3,2,2,2
+S03.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S03.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “rechecked”.,"The recycler could read the status field. The operator released the value ""rechecked"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""rechecked"".",Correct,0,2,2,2,2
+S03.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?","The second inspection identifies A. The inventory shows A in position 1, with no recorded replacement.",Module A is present.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Module A is present.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Module A is present.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Module A is present.,Correct,0,10,2,2,2
+,,,,UNTP,Module A is present.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Module A is present.,Correct,0,4,2,2,2
+S04.Q1,Which dealer reported this inspection?,Dealer B signed the inspection record identified in the service report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S04.Q2,Which modules did the manufacturer or the inspecting dealer identify?,The notice lists A. The dealer found no additional modules.,Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S04.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S04-r2.,Assessor X examined revision S04-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S04-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S04-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S04-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S04-r2.,Correct,0,3,2,2,2
+S04.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S04.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “reviewed”.,"The recycler could read the status field. The operator released the value ""reviewed"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""reviewed"".",Correct,0,2,2,2,2
+S04.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?","The notice lists A. The inventory shows A in position 1, and no earlier repair lists A as removed.",Module A is present.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Module A is present.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Module A is present.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Module A is present.,Correct,0,10,2,2,2
+,,,,UNTP,Module A is present.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Module A is present.,Correct,0,4,2,2,2
+S05.Q1,Which dealer reported this inspection?,Dealer B signed the inspection record identified in the service report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S05.Q2,Which modules did the manufacturer or the inspecting dealer identify?,"The notice and the inspection both name A. Since the serial numbers match, they identify one module.",Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S05.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S05-r2.,Assessor X examined revision S05-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S05-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S05-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S05-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S05-r2.,Correct,0,3,2,2,2
+S05.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S05.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “reviewed”.,"The recycler could read the status field. The operator released the value ""reviewed"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""reviewed"".",Correct,0,2,2,2,2
+S05.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?","Both sources name A. Its serial number appears in the inventory, with no earlier replacement recorded.",Module A is present.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Module A is present.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Module A is present.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Module A is present.,Correct,0,10,2,2,2
+,,,,UNTP,Module A is present.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Module A is present.,Correct,0,4,2,2,2
+S06.Q1,Which dealer reported this inspection?,Dealer B signed the inspection record identified in the service report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S06.Q2,Which modules did the manufacturer or the inspecting dealer identify?,"The notice lists module A. The dealer found a second module, B.",Modules A and B,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Modules A and B,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Modules A and B,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Modules A and B,Correct,0,4,2,2,2
+,,,,UNTP,Modules A and B,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Modules A and B,Correct,0,2,2,2,2
+S06.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S06-r2.,Assessor X examined revision S06-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S06-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S06-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S06-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S06-r2.,Correct,0,3,2,2,2
+S06.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S06.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “reviewed”.,"The recycler could read the status field. The operator released the value ""reviewed"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""reviewed"".",Correct,0,2,2,2,2
+S06.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?",The inventory shows A in position 1 and B in position 2. Neither serial number appears in the list of replaced modules.,Modules A and B are present.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Modules A and B are present.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Modules A and B are present.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Modules A and B are present.,Correct,0,10,2,2,2
+,,,,UNTP,Modules A and B are present.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Modules A and B are present.,Correct,0,4,2,2,2
+S07.Q1,Which dealer reported this inspection?,Dealer B signed the inspection record identified in the service report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S07.Q2,Which modules did the manufacturer or the inspecting dealer identify?,The notice lists A. The inspection adds no other serial number.,Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S07.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S07-r2.,Assessor X examined revision S07-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S07-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S07-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S07-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S07-r2.,Correct,0,3,2,2,2
+S07.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S07.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “reviewed”.,"The recycler could read the status field. The operator released the value ""reviewed"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""reviewed"".",Correct,0,2,2,2,2
+S07.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?","The notice lists A, but the inventory omits it. The earlier repair record states that C replaced A.",Module A was recorded as previously replaced.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Module A was recorded as previously replaced.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Module A was recorded as previously replaced.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Module A was recorded as previously replaced.,Correct,0,10,2,2,2
+,,,,UNTP,Module A was recorded as previously replaced.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Module A was recorded as previously replaced.,Correct,0,4,2,2,2
+S08.Q1,Which dealer reported this inspection?,Dealer B signed the inspection record identified in the service report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S08.Q2,Which modules did the manufacturer or the inspecting dealer identify?,The notice identifies A by serial number. The dealer found no additional modules.,Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S08.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S08-r2.,Assessor X examined revision S08-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S08-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S08-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S08-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S08-r2.,Correct,0,3,2,2,2
+S08.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S08.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “reviewed”.,"The recycler could read the status field. The operator released the value ""reviewed"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""reviewed"".",Correct,0,2,2,2,2
+S08.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?","The notice places A in position 1. Its serial number appears in position 2 of the inventory, so the module is still in the battery.",Module A is present.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Module A is present.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Module A is present.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Module A is present.,Correct,0,10,2,2,2
+,,,,UNTP,Module A is present.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Module A is present.,Correct,0,4,2,2,2
+S09.Q1,Which dealer reported this inspection?,Dealer B signed the inspection record identified in the service report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S09.Q2,Which modules did the manufacturer or the inspecting dealer identify?,The notice identifies A. The inspecting dealer reports no additional modules.,Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S09.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S09-r2.,Assessor X examined revision S09-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S09-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S09-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S09-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S09-r2.,Correct,0,3,2,2,2
+S09.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S09.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “reviewed”.,"The recycler could read the status field. The operator released the value ""reviewed"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""reviewed"".",Correct,0,2,2,2,2
+S09.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?",The notice lists A. The inventory shows C in position 1 and omits A. The repair history lists no replacement for A.,The absence of module A remains unexplained.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,The absence of module A remains unexplained.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,The absence of module A remains unexplained.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,The absence of module A remains unexplained.,Correct,0,10,2,2,2
+,,,,UNTP,The absence of module A remains unexplained.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,The absence of module A remains unexplained.,Correct,0,4,2,2,2
+S10.Q1,Which dealer reported this inspection?,Dealer B signed the inspection record identified in the service report.,Dealer B,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Dealer B,Correct,0,1,1,1,1
+,,,,CIRPASS-2,Dealer B,Correct,0,3,1,1,1
+,,,,OpenEPCIS,Dealer B,Correct,0,2,1,1,1
+,,,,UNTP,Dealer B,Correct,0,3,1,1,1
+,,,,Collaboration evidence graph,Dealer B,Correct,0,1,1,1,1
+S10.Q2,Which modules did the manufacturer or the inspecting dealer identify?,"The notice lists no modules. The repeat test identifies A, so A is included among the reported findings.",Module A,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,Module A,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Module A,Correct,0,4,2,2,2
+,,,,OpenEPCIS,Module A,Correct,0,4,2,2,2
+,,,,UNTP,Module A,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Module A,Correct,0,2,2,2,2
+S10.Q3,Who assessed the service report and which revision did they examine?,X signed the assessment. Its report reference matches revision S10-r2.,Assessor X examined revision S10-r2.,Battery Pass (control),No information retrieved.,No answer,1,0,0,0,0
+,,,,DPPO,Assessor X examined revision S10-r2.,Correct,0,2,2,2,2
+,,,,CIRPASS-2,Assessor X. The report revision was unavailable.,Partial,1,2,1,1,1
+,,,,OpenEPCIS,Assessor X examined revision S10-r2.,Correct,0,3,2,2,2
+,,,,UNTP,Assessor X examined revision S10-r2.,Correct,0,4,2,2,2
+,,,,Collaboration evidence graph,Assessor X examined revision S10-r2.,Correct,0,3,2,2,2
+S10.Q4,"Which dealer could submit the report, and did the operator accept the update?",The permit names Dealer B as the submitter. The operator recorded the update as accepted.,Dealer B could submit the report. The operator accepted the update.,Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,Dealer B could submit the report. The operator accepted the update.,Correct,0,3,2,2,2
+S10.Q5,"Which field could the recycler read, and what value did the operator release?",The grant allows access to the status field. The disclosure record gives its value as “reviewed”.,"The recycler could read the status field. The operator released the value ""reviewed"".",Battery Pass (control),No information retrieved.,No answer,2,0,0,0,0
+,,,,DPPO,No information retrieved.,No answer,2,0,0,0,0
+,,,,CIRPASS-2,No information retrieved.,No answer,2,0,0,0,0
+,,,,OpenEPCIS,No information retrieved.,No answer,2,0,0,0,0
+,,,,UNTP,No information retrieved.,No answer,2,0,0,0,0
+,,,,Collaboration evidence graph,"The recycler could read the status field. The operator released the value ""reviewed"".",Correct,0,2,2,2,2
+S10.Q6,"Which listed modules are present, which were recorded as replaced and which remain unexplained?","The repeat test names A, but the inventory omits it. The repair history states that C replaced A.",Module A was recorded as previously replaced.,Battery Pass (control),No information retrieved.,No answer,4,0,0,0,0
+,,,,DPPO,Module A was recorded as previously replaced.,Correct,0,7,2,2,2
+,,,,CIRPASS-2,Module A was recorded as previously replaced.,Correct,0,10,2,2,2
+,,,,OpenEPCIS,Module A was recorded as previously replaced.,Correct,0,10,2,2,2
+,,,,UNTP,Module A was recorded as previously replaced.,Correct,0,10,2,2,2
+,,,,Collaboration evidence graph,Module A was recorded as previously replaced.,Correct,0,4,2,2,2
+,,,,,,,,,,,
+Column,What it contains,,,,,,,,,,
+Request ID,"Scenario and question, e.g. S07.Q5. Blank labels continue the same request for six rows.",,,,,,,,,,
+Competency question,The question asked for this battery.,,,,,,,,,,
+What the service records show,The facts in the synthetic records that support this answer.,,,,,,,,,,
+Expected answer,The answer established from the service records before testing the six mappings.,,,,,,,,,,
+Representation,The study’s mapping of each model in Table 11. Battery Pass is the product attribute control.,,,,,,,,,,
+Answer from graph,The information retrieved before consulting the original documents. An empty module list is a valid finding.,,,,,,,,,,
+Direct result,"Whether the graph supplied a correct answer, part of the answer or no answer.",,,,,,,,,,
+Extra document reads,Documents opened for missing facts. All answers matched the expected result after these reads.,,,,,,,,,,
+Triple patterns,SPARQL patterns used for this request. Table 11 averages this count over correct direct answers only.,,,,,,,,,,
+Items represented,Distinct items retrieved out of 11 per battery. The two lists reused in Q6 count only in Q2.,,,,,,,,,,
+Correct items,Retrieved items that matched the case records.,,,,,,,,,,
+Traceable items,Retrieved items checked against their signed sources.,,,,,,,,,,
